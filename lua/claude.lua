@@ -21,6 +21,8 @@ function M.toggle()
   else
     api.nvim_win_set_buf(M.win, M.buf)
   end
+
+  vim.cmd('startinsert')
 end
 
 return M
